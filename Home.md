@@ -4,8 +4,8 @@
 ## Team
 
 * E/19/492 - Somawansha M.V.N.L.
-* E/19/452 - Wimalasiri P.M.A.C
-* E/19/278 - Perera A.P.T.T
+* E/19/452 - Wimalasiri P.M.A.C.
+* E/19/278 - Perera A.P.T.T.
 
 ## Introduction
 
